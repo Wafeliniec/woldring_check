@@ -7,7 +7,8 @@
     "schoolholm-26-03",
     "schoolholm-26-10",
     "soephuisstraatje-13-02",
-    "soephuisstraatje-18-14"
+    "soephuisstraatje-18-14",
+    "soephuisstraatje-18-16"
   ],
   "last_seen": {
     "schoolholm-26-10": {
@@ -25,6 +26,14 @@
       "availability": "Beschikbaar per: 16-01-2027",
       "price": "€1.038,11 per maand",
       "surface": "23,00m²"
+    },
+    "soephuisstraatje-18-16": {
+      "title": "Soephuisstraatje 18-16",
+      "url": "https://woldringverhuur.nl/soephuisstraatje-18-16/",
+      "available": true,
+      "availability": "Beschikbaar per: 01-02-2027",
+      "price": "€908,65 per maand",
+      "surface": "21,00m²"
     },
     "oosterstraat-19a-04": {
       "title": "Oosterstraat 19A-04",
@@ -201,14 +210,6 @@
       "availability": "Niet beschikbaar",
       "price": "€173,34",
       "surface": "26,00m²"
-    },
-    "soephuisstraatje-18-16": {
-      "title": "Soephuisstraatje 18-16",
-      "url": "https://woldringverhuur.nl/soephuisstraatje-18-16/",
-      "available": false,
-      "availability": "Niet beschikbaar",
-      "price": "€184,97",
-      "surface": "21,00m²"
     },
     "soephuisstraatje-18-24": {
       "title": "Soephuisstraatje 18-24",
