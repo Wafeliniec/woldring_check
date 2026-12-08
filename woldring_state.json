@@ -2,6 +2,8 @@
   "known_active_ids": [
     "friesestraatweg-149-47",
     "friesestraatweg-159-09",
+    "oosterstraat-19a-04",
+    "oosterstraat-19a-06",
     "schoolholm-26-03",
     "schoolholm-26-10",
     "soephuisstraatje-13-02",
@@ -15,6 +17,22 @@
       "availability": "Beschikbaar per: 01-01-2027",
       "price": "€1.022,41 per maand",
       "surface": "21,00m²"
+    },
+    "oosterstraat-19a-06": {
+      "title": "Oosterstraat 19A-06",
+      "url": "https://woldringverhuur.nl/oosterstraat-19a-06/",
+      "available": true,
+      "availability": "Beschikbaar per: 16-01-2027",
+      "price": "€1.038,11 per maand",
+      "surface": "23,00m²"
+    },
+    "oosterstraat-19a-04": {
+      "title": "Oosterstraat 19A-04",
+      "url": "https://woldringverhuur.nl/oosterstraat-19a-04/",
+      "available": true,
+      "availability": "Beschikbaar per: 01-01-2027",
+      "price": "€1.114,38 per maand",
+      "surface": "28,00m²"
     },
     "soephuisstraatje-18-14": {
       "title": "Soephuisstraatje 18-14",
