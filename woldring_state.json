@@ -136,14 +136,6 @@
       "price": "€173,34",
       "surface": "26,00m²"
     },
-    "soephuisstraatje-18-24": {
-      "title": "Soephuisstraatje 18-24",
-      "url": "https://woldringverhuur.nl/soephuisstraatje-18-24/",
-      "available": false,
-      "availability": "Niet beschikbaar",
-      "price": "€188,80",
-      "surface": "41,00m²"
-    },
     "soephuisstraatje-13-03": {
       "title": "Soephuisstraatje 13-03",
       "url": "https://woldringverhuur.nl/soephuisstraatje-13-03/",
@@ -159,6 +151,14 @@
       "availability": "Niet beschikbaar",
       "price": "€76,25",
       "surface": "37,00m²"
+    },
+    "soephuisstraatje-18-24": {
+      "title": "Soephuisstraatje 18-24",
+      "url": "https://woldringverhuur.nl/soephuisstraatje-18-24/",
+      "available": false,
+      "availability": "Niet beschikbaar",
+      "price": "€188,80",
+      "surface": "41,00m²"
     },
     "oosterstraat-19a-20": {
       "title": "Oosterstraat 19A-20",
